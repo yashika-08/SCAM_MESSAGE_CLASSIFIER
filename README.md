@@ -127,9 +127,7 @@ Your bank account has been suspended. Verify immediately at xyz-login.xyz
 
 ## 👩‍💻 Author
 
-**Yashika Garg**
+**Yashika**
 
 ---
 
-## ⭐ If you like this project
-Give it a ⭐ on GitHub!
