@@ -36,4 +36,4 @@ with open("model/model.pkl", "wb") as f:
 with open("model/vectorizer.pkl", "wb") as f:
     pickle.dump(vectorizer, f)
 
-print("✅ Model trained and saved successfully!")
+print("Model trained and saved successfully!")

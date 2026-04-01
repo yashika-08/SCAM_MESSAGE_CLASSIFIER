@@ -24,7 +24,7 @@ def classify():
 
     msg_lower = message.lower()
 
-    # 🚨 RULE-BASED DETECTION
+    #  RULE-BASED DETECTION
     red_flags = []
     keywords = [
         "urgent", "verify", "click", "login",
@@ -37,7 +37,7 @@ def classify():
         if word in msg_lower:
             red_flags.append(word)
 
-    # ✅ Strong rule trigger
+    #  Strong rule trigger
     if len(red_flags) >= 2:
         return jsonify({
             "verdict": "SCAM",
@@ -46,7 +46,7 @@ def classify():
             "red_flags": red_flags
         })
 
-    # 🤖 ML MODEL (fallback)
+    #  ML MODEL (fallback)
     vec = vectorizer.transform([message])
     prob = model.predict_proba(vec)[0]
 
